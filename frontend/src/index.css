@@ -2238,3 +2238,28 @@ form .checkbox-group input[type="checkbox"] {
   height: 18px !important;
   margin: 0 !important;
 }
+
+/* Customer / Category checkbox alignment */
+form input[type="checkbox"] {
+  width: 18px !important;
+  height: 18px !important;
+  margin: 0 8px 0 0 !important;
+  flex: 0 0 auto !important;
+}
+
+form .checkbox-group {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  width: fit-content !important;
+  margin: 10px 0 !important;
+}
+
+form .checkbox-group label {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  width: auto !important;
+  margin: 0 !important;
+  gap: 8px !important;
+}

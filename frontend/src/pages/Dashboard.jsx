@@ -113,9 +113,9 @@ function Dashboard() {
           </p>
         </div>
 
-        <div className="today-badge">
-          📅 Today
-        </div>
+        <button className="today-badge" onClick={fetchDashboard}>
+  📅 Today
+</button>
       </div>
 
       {/* Statistics */}
